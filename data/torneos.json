@@ -383,5 +383,26 @@
   ],
   "categoriasTexto": "Alevín, infantil y cadete · equipos mixtos de 4x4",
   "inscripcion": "Cuota orientativa: 20 € por equipo. De 9:00 a 15:00. Inscripción con el código QR del cartel del club."
+ },
+ {
+  "id": "torneo-benefico-reyes-las-rozas-2027",
+  "nombre": "VIII Torneo Benéfico de Reyes 4x4 Mixto",
+  "organizador": "CV Las Rozas",
+  "lugar": "Polideportivo La Marazuela, Las Rozas",
+  "pais": "España",
+  "tipoFecha": "exacta",
+  "fechaInicio": "2027-01-03",
+  "categorias": [
+   "junior",
+   "senior"
+  ],
+  "categoriasTexto": "Nacidos en 2008 o antes · equipos mixtos de 4x4",
+  "sexos": [],
+  "inscripcionAbierta": true,
+  "inscripcion": "Cuota orientativa: 50 € por equipo, con fruta y agua incluidas. Máximo 5 jugadores por equipo. Inscripción con el enlace de la biografía del Instagram del club.",
+  "notas": "Torneo benéfico: se recogen juguetes y juegos de mesa con la Fundación Tierra para Todos. Premio al mejor disfraz.",
+  "web": "https://www.instagram.com/cvlasrozas/",
+  "origen": "fuentes-publicas",
+  "fechaActualizacion": "2026-12-02"
  }
 ]
