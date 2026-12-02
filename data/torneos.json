@@ -341,5 +341,47 @@
   "web": "https://www.instagram.com/clubvoleibolguadarrama/",
   "origen": "fuentes-publicas",
   "fechaActualizacion": "2026-12-02"
+ },
+ {
+  "organizador": "Club Unificado Voleibol Alcorcón",
+  "lugar": "Polideportivo Los Cantos, Alcorcón",
+  "pais": "España",
+  "tipoFecha": "exacta",
+  "sexos": [],
+  "inscripcionAbierta": true,
+  "web": "https://www.instagram.com/cuvalcorcon/",
+  "origen": "fuentes-publicas",
+  "fechaActualizacion": "2026-12-02",
+  "id": "cuva-torneo-navidad-4x4-mayores-2027",
+  "nombre": "Torneo de Navidad 4x4 Mixto CUVA · Juvenil a sénior",
+  "fechaInicio": "2027-01-02",
+  "categorias": [
+   "juvenil",
+   "junior",
+   "senior"
+  ],
+  "categoriasTexto": "Juvenil, júnior y sénior · equipos mixtos de 4x4",
+  "inscripcion": "Cuota orientativa: 50 € por equipo. De 9:00 a 20:00. Inscripción con el código QR del cartel del club."
+ },
+ {
+  "organizador": "Club Unificado Voleibol Alcorcón",
+  "lugar": "Polideportivo Los Cantos, Alcorcón",
+  "pais": "España",
+  "tipoFecha": "exacta",
+  "sexos": [],
+  "inscripcionAbierta": true,
+  "web": "https://www.instagram.com/cuvalcorcon/",
+  "origen": "fuentes-publicas",
+  "fechaActualizacion": "2026-12-02",
+  "id": "cuva-torneo-navidad-4x4-base-2027",
+  "nombre": "Torneo de Navidad 4x4 Mixto CUVA · Alevín a cadete",
+  "fechaInicio": "2027-01-03",
+  "categorias": [
+   "alevin",
+   "infantil",
+   "cadete"
+  ],
+  "categoriasTexto": "Alevín, infantil y cadete · equipos mixtos de 4x4",
+  "inscripcion": "Cuota orientativa: 20 € por equipo. De 9:00 a 15:00. Inscripción con el código QR del cartel del club."
  }
 ]
