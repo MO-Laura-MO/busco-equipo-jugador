@@ -41,7 +41,16 @@ function Chip({
  * Filtros de la página de torneos. Un torneo sin categorías publicadas se
  * muestra con cualquier categoría: puede incluirla y no queremos esconderlo.
  */
-export default function ListadoTorneos({ torneos, hoy }: { torneos: Torneo[]; hoy: string }) {
+export default function ListadoTorneos({
+  torneos,
+  hoy,
+  logos = {},
+}: {
+  torneos: Torneo[];
+  hoy: string;
+  /** clubId → escudo, ya filtrado a clubes verificados (se calcula en el servidor). */
+  logos?: Record<string, string>;
+}) {
   const [categoria, setCategoria] = useState<Categoria | null>(null);
   const [estado, setEstado] = useState<FiltroEstado | null>(null);
 
@@ -112,7 +121,7 @@ export default function ListadoTorneos({ torneos, hoy }: { torneos: Torneo[]; ho
       ) : (
         <ul>
           {filtrados.map((t) => (
-            <FilaTorneo key={t.id} t={t} hoy={hoy} />
+            <FilaTorneo key={t.id} t={t} hoy={hoy} logo={t.clubId ? logos[t.clubId] : undefined} />
           ))}
         </ul>
       )}

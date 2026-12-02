@@ -184,6 +184,7 @@
  {
   "id": "torneo-nacional-ciudad-alcala-2026",
   "nombre": "I Torneo Nacional Ciudad de Alcalá",
+  "clubId": "cv-alcala",
   "organizador": "CV Alcalá",
   "lugar": "Alcalá de Henares",
   "pais": "España",
@@ -354,6 +355,7 @@
   "fechaActualizacion": "2026-12-02",
   "id": "cuva-torneo-navidad-4x4-mayores-2027",
   "nombre": "Torneo de Navidad 4x4 Mixto CUVA · Juvenil a sénior",
+  "clubId": "club-unificado-voleibol-alcorcon",
   "fechaInicio": "2027-01-02",
   "categorias": [
    "juvenil",
@@ -375,6 +377,7 @@
   "fechaActualizacion": "2026-12-02",
   "id": "cuva-torneo-navidad-4x4-base-2027",
   "nombre": "Torneo de Navidad 4x4 Mixto CUVA · Alevín a cadete",
+  "clubId": "club-unificado-voleibol-alcorcon",
   "fechaInicio": "2027-01-03",
   "categorias": [
    "alevin",
@@ -387,6 +390,7 @@
  {
   "id": "torneo-benefico-reyes-las-rozas-2027",
   "nombre": "VIII Torneo Benéfico de Reyes 4x4 Mixto",
+  "clubId": "cv-las-rozas",
   "organizador": "CV Las Rozas",
   "lugar": "Polideportivo La Marazuela, Las Rozas",
   "pais": "España",

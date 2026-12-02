@@ -1,3 +1,5 @@
+import Image from "next/image";
+import Link from "next/link";
 import { CalendarClock, ExternalLink, MapPin, Users } from "lucide-react";
 import {
   Torneo,
@@ -22,7 +24,21 @@ function fechaCorta(iso: string): string {
   return `${d} de ${meses[m - 1]}`;
 }
 
-export default function FilaTorneo({ t, hoy, celebrado = false }: { t: Torneo; hoy: string; celebrado?: boolean }) {
+export default function FilaTorneo({
+  t,
+  hoy,
+  celebrado = false,
+  logo,
+  mostrarOrganizador = true,
+}: {
+  t: Torneo;
+  hoy: string;
+  celebrado?: boolean;
+  /** Escudo del club organizador, solo si tiene perfil verificado con escudo. */
+  logo?: string;
+  /** En la ficha del propio club sobra decir quién organiza. */
+  mostrarOrganizador?: boolean;
+}) {
   const col = columnaFecha(t);
   const categorias = textoCategorias(t);
   const inscripcion = celebrado ? null : estadoInscripcion(t, hoy);
@@ -57,8 +73,21 @@ export default function FilaTorneo({ t, hoy, celebrado = false }: { t: Torneo; h
           )}
         </div>
         <div className="min-w-0 flex-1">
-          <h3 className={`text-[15px] font-medium leading-snug ${celebrado ? "text-tinta-2" : "text-tinta"}`}>
-            {t.nombre}
+          <h3
+            className={`flex items-center gap-[6px] text-[15px] font-medium leading-snug ${
+              celebrado ? "text-tinta-2" : "text-tinta"
+            }`}
+          >
+            {logo && (
+              <Image
+                src={logo}
+                alt=""
+                width={26}
+                height={26}
+                className="h-[26px] w-[26px] shrink-0 rounded-full border border-borde-fila bg-white object-contain p-[2px]"
+              />
+            )}
+            <span>{t.nombre}</span>
           </h3>
           <p className="mt-[2px] text-[13.5px] leading-snug text-tinta-2">{textoFecha(t)}</p>
           <p className="mt-[2px] text-[12.5px] leading-snug text-tinta-2">
@@ -68,10 +97,21 @@ export default function FilaTorneo({ t, hoy, celebrado = false }: { t: Torneo; h
             <MapPin size={13} strokeWidth={1.75} className="shrink-0" />
             <span>{t.lugar}</span>
           </p>
-          <p className="mt-[3px] flex items-center gap-[5px] text-[12.5px] leading-snug text-tinta-3">
-            <Users size={13} strokeWidth={1.75} className="shrink-0" />
-            <span>Organiza: {t.organizador}</span>
-          </p>
+          {mostrarOrganizador && (
+            <p className="mt-[3px] flex items-center gap-[5px] text-[12.5px] leading-snug text-tinta-3">
+              <Users size={13} strokeWidth={1.75} className="shrink-0" />
+              <span>
+                Organiza:{" "}
+                {t.clubId ? (
+                  <Link href={`/clubes/${t.clubId}`} className="text-acento underline underline-offset-2">
+                    {t.organizador}
+                  </Link>
+                ) : (
+                  t.organizador
+                )}
+              </span>
+            </p>
+          )}
           {!celebrado && t.inscripcion && (
             <p className="mt-[6px] text-[12.5px] leading-relaxed text-tinta-2">{t.inscripcion}</p>
           )}

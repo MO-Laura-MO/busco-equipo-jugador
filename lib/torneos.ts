@@ -9,6 +9,8 @@ import { Categoria, Origen, Sexo, etiquetaCategoria, ordenCategoria } from "@/li
 export interface Torneo {
   id: string;
   nombre: string;
+  /** Club del directorio que lo organiza, si lo hay: enlaza a su ficha y, si está verificado, pone su escudo. */
+  clubId?: string;
   organizador: string;
   lugar: string;
   pais: string;
@@ -129,4 +131,9 @@ export function textoCategorias(t: Torneo): string {
 /** Fecha de la entrada más reciente, para el pie de la página. */
 export function ultimaActualizacionTorneos(): string {
   return torneos.map((t) => t.fechaActualizacion).sort().at(-1) ?? "";
+}
+
+/** Torneos vigentes que organiza un club del directorio, para su ficha. */
+export function torneosDeClub(clubId: string, hoy: string): Torneo[] {
+  return separarTorneos(hoy).proximos.filter((t) => t.clubId === clubId);
 }

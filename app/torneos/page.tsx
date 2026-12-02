@@ -5,7 +5,18 @@ import Actualizado from "@/components/Actualizado";
 import FilaTorneo from "@/components/FilaTorneo";
 import ListadoTorneos from "@/components/ListadoTorneos";
 import { EMAIL_CORRECCIONES } from "@/lib/config";
-import { separarTorneos, ultimaActualizacionTorneos } from "@/lib/torneos";
+import { clubPorId } from "@/lib/datos";
+import { separarTorneos, torneos, ultimaActualizacionTorneos } from "@/lib/torneos";
+
+/** Escudos de los clubes organizadores con perfil verificado, como en las pruebas. */
+function escudos(): Record<string, string> {
+  const mapa: Record<string, string> = {};
+  for (const t of torneos) {
+    const club = t.clubId ? clubPorId(t.clubId) : undefined;
+    if (club?.logo && club.verificado === true) mapa[club.id] = club.logo;
+  }
+  return mapa;
+}
 
 export const metadata: Metadata = {
   title: { absolute: "Torneos de voleibol base 2026-27: Copa de España y torneos para clubes" },
@@ -38,7 +49,7 @@ export default function Torneos() {
         </div>
       </header>
 
-      <ListadoTorneos torneos={proximos} hoy={hoy} />
+      <ListadoTorneos torneos={proximos} hoy={hoy} logos={escudos()} />
 
       {celebrados.length > 0 && (
         <section>
@@ -47,7 +58,7 @@ export default function Torneos() {
           </h2>
           <ul>
             {celebrados.map((t) => (
-              <FilaTorneo key={t.id} t={t} hoy={hoy} celebrado />
+              <FilaTorneo key={t.id} t={t} hoy={hoy} celebrado logo={t.clubId ? escudos()[t.clubId] : undefined} />
             ))}
           </ul>
         </section>

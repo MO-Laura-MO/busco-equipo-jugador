@@ -15,6 +15,7 @@ import {
   MapPin,
   RefreshCw,
   Tent,
+  Trophy,
   Ticket,
   Twitter,
   Users,
@@ -23,6 +24,7 @@ import {
 } from "lucide-react";
 import ContactoClub from "@/components/ContactoClub";
 import FilaCampus from "@/components/FilaCampus";
+import FilaTorneo from "@/components/FilaTorneo";
 import FilaPartido from "@/components/FilaPartido";
 import FilaVacante from "@/components/FilaVacante";
 import Seguir from "@/components/Seguir";
@@ -50,6 +52,7 @@ import {
 } from "@/lib/datos";
 import { EMAIL_CORRECCIONES, URL_SITIO } from "@/lib/config";
 import { campusDeClub } from "@/lib/campus";
+import { torneosDeClub } from "@/lib/torneos";
 import { URL_RFEVB, partidosDeEquipo } from "@/lib/partidos";
 import { coloresClub } from "@/lib/color";
 
@@ -154,6 +157,7 @@ export default async function FichaClub({
   const vacantes = vacantesDeClub(club.id);
   const hoy = new Date().toISOString().slice(0, 10);
   const campusClub = campusDeClub(club.id, hoy);
+  const torneosClub = torneosDeClub(club.id, hoy);
   // Solo los clubes de Madrid con equipo en Superliga llevan `equipoSuperliga`.
   const partidosClub = club.equipoSuperliga
     ? partidosDeEquipo(club.equipoSuperliga, hoy)
@@ -394,6 +398,29 @@ export default async function FichaClub({
           <ul>
             {campusClub.map((c) => (
               <FilaCampus key={c.id} c={c} mostrarOrganizador={false} />
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {torneosClub.length > 0 && (
+        <section id="torneos" className="scroll-mt-[100px]">
+          <h2
+            className={`flex items-center gap-[6px] px-4 py-[9px] text-[12.5px] ${
+              colores ? "" : "bg-barra text-tinta-2"
+            }`}
+            style={
+              colores
+                ? { backgroundColor: colores.barra, color: colores.barraTexto }
+                : undefined
+            }
+          >
+            <Trophy size={14} strokeWidth={1.75} className="shrink-0" />
+            {torneosClub.length === 1 ? "Torneo del club" : `${torneosClub.length} torneos del club`}
+          </h2>
+          <ul>
+            {torneosClub.map((t) => (
+              <FilaTorneo key={t.id} t={t} hoy={hoy} mostrarOrganizador={false} />
             ))}
           </ul>
         </section>
