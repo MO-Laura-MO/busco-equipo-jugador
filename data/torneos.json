@@ -322,5 +322,24 @@
   "web": "https://www.instagram.com/plivamanager/",
   "origen": "fuentes-publicas",
   "fechaActualizacion": "2026-11-06"
+ },
+ {
+  "id": "torneo-navideno-4x4-guadarrama-2027",
+  "nombre": "Torneo Navideño 4x4 Mixto",
+  "organizador": "Club Voleibol Guadarrama",
+  "lugar": "Polideportivo Juan Antonio Caudrillero, Guadarrama",
+  "pais": "España",
+  "tipoFecha": "exacta",
+  "fechaInicio": "2027-01-03",
+  "categorias": [
+   "senior"
+  ],
+  "categoriasTexto": "Sénior · equipos mixtos de 4x4",
+  "sexos": [],
+  "inscripcionAbierta": true,
+  "inscripcion": "Cuota orientativa: 40 € por equipo. De 10:00 a 20:00. Inscripción con el club.",
+  "web": "https://www.instagram.com/clubvoleibolguadarrama/",
+  "origen": "fuentes-publicas",
+  "fechaActualizacion": "2026-12-02"
  }
 ]
