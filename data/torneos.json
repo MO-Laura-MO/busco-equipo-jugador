@@ -408,5 +408,52 @@
   "web": "https://www.instagram.com/cvlasrozas/",
   "origen": "fuentes-publicas",
   "fechaActualizacion": "2026-12-02"
+ },
+ {
+  "id": "cv-mostoles-torneo-reyes-base-2027",
+  "nombre": "Torneo de Reyes 4x4 Mixto CV Móstoles · Menores de 15 y familiar",
+  "clubId": "cv-mostoles",
+  "organizador": "CV Móstoles",
+  "lugar": "Polideportivo PAU 4, Móstoles",
+  "pais": "España",
+  "tipoFecha": "exacta",
+  "sexos": [],
+  "inscripcionAbierta": true,
+  "notas": "Dos fases, grupos y eliminatorias, con un mínimo de 4 partidos garantizados. Premios para los tres primeros clasificados.",
+  "web": "https://www.instagram.com/cvmostoles/",
+  "origen": "fuentes-publicas",
+  "fechaActualizacion": "2026-12-07",
+  "fechaInicio": "2027-01-02",
+  "categorias": [
+   "benjamin",
+   "alevin",
+   "infantil",
+   "cadete"
+  ],
+  "categoriasTexto": "Menores de 15 años, nacidos en 2011 y posteriores, y categoría familiar para familias y escuelas de adultos · equipos mixtos de 4x4",
+  "inscripcion": "De 9:00 a 14:00. Inscripción en la app Cluber, con un enlace para las categorías inferiores y otro para la categoría familiar. Abierto a jugadores federados y no federados."
+ },
+ {
+  "id": "cv-mostoles-torneo-reyes-absoluta-2027",
+  "nombre": "Torneo de Reyes 4x4 Mixto CV Móstoles · Absoluta",
+  "clubId": "cv-mostoles",
+  "organizador": "CV Móstoles",
+  "lugar": "Polideportivo PAU 4, Móstoles",
+  "pais": "España",
+  "tipoFecha": "exacta",
+  "sexos": [],
+  "inscripcionAbierta": true,
+  "notas": "Dos fases, grupos y eliminatorias, con un mínimo de 4 partidos garantizados. Premios para los tres primeros clasificados.",
+  "web": "https://www.instagram.com/cvmostoles/",
+  "origen": "fuentes-publicas",
+  "fechaActualizacion": "2026-12-07",
+  "fechaInicio": "2027-01-03",
+  "categorias": [
+   "juvenil",
+   "junior",
+   "senior"
+  ],
+  "categoriasTexto": "Categoría absoluta, nacidos en 2010 y anteriores · equipos mixtos de 4x4",
+  "inscripcion": "Cuota orientativa: 12 € por jugador. De 9:00 a 21:00. Inscripción en la app Cluber. Abierto a jugadores federados y no federados."
  }
 ]
