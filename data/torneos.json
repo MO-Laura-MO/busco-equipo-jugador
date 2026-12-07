@@ -435,7 +435,7 @@
  },
  {
   "id": "cv-mostoles-torneo-reyes-absoluta-2027",
-  "nombre": "Torneo de Reyes 4x4 Mixto CV Móstoles · Absoluta",
+  "nombre": "Torneo de Reyes 4x4 Mixto CV Móstoles · Nacidos en 2010 y anteriores",
   "clubId": "cv-mostoles",
   "organizador": "CV Móstoles",
   "lugar": "Polideportivo PAU 4, Móstoles",
@@ -453,7 +453,7 @@
    "junior",
    "senior"
   ],
-  "categoriasTexto": "Categoría absoluta, nacidos en 2010 y anteriores · equipos mixtos de 4x4",
+  "categoriasTexto": "Nacidos en 2010 y anteriores · equipos mixtos de 4x4",
   "inscripcion": "Cuota orientativa: 12 € por jugador. De 9:00 a 21:00. Inscripción en la app Cluber. Abierto a jugadores federados y no federados."
  }
 ]
