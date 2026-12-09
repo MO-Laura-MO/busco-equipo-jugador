@@ -3155,5 +3155,51 @@
   "notas": "Pruebas hasta mediados de octubre. Buscan jugadoras con y sin experiencia.",
   "origen": "club",
   "fechaActualizacion": "2026-10-01"
+ },
+ {
+  "clubId": "club-tutribu-voley",
+  "categoria": "benjamin",
+  "sexo": "mixto",
+  "tipoEntidad": [
+   "escuela"
+  ],
+  "nivel": "",
+  "temporada": "2026-27",
+  "tipoFecha": "abierta",
+  "fecha": "",
+  "mesAprox": "",
+  "estadoFecha": "confirmada",
+  "hora": "",
+  "pabellon": "",
+  "direccion": "",
+  "mapsUrl": "",
+  "avisoPrevio": true,
+  "cuotaOrientativa": "",
+  "notas": "Entrenan en el Barrio del Pilar, Tetuán y Plaza Castilla. Se contacta por teléfono con el club.",
+  "origen": "club",
+  "fechaActualizacion": "2026-12-09"
+ },
+ {
+  "clubId": "club-tutribu-voley",
+  "categoria": "alevin",
+  "sexo": "mixto",
+  "tipoEntidad": [
+   "escuela"
+  ],
+  "nivel": "",
+  "temporada": "2026-27",
+  "tipoFecha": "abierta",
+  "fecha": "",
+  "mesAprox": "",
+  "estadoFecha": "confirmada",
+  "hora": "",
+  "pabellon": "",
+  "direccion": "",
+  "mapsUrl": "",
+  "avisoPrevio": true,
+  "cuotaOrientativa": "",
+  "notas": "Entrenan en el Barrio del Pilar, Tetuán y Plaza Castilla. Se contacta por teléfono con el club.",
+  "origen": "club",
+  "fechaActualizacion": "2026-12-09"
  }
 ]
