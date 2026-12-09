@@ -38,5 +38,26 @@
   "web": "https://app.cluber.es/p/c_voleibol_pinto",
   "origen": "fuentes-publicas",
   "fechaActualizacion": "2026-12-02"
+ },
+ {
+  "id": "cv-torrelodones-campus-navidad-2026",
+  "nombre": "Campus de Tecnificación de Navidad CV Torrelodones",
+  "clubId": "club-voleibol-torrelodones",
+  "organizador": "Club Voleibol Torrelodones",
+  "temporada": "navidad",
+  "municipio": "Torrelodones",
+  "provincia": "Madrid",
+  "pabellon": "Polideportivo de Torrelodones",
+  "fechaInicio": "2026-12-23",
+  "fechaFin": "2026-12-30",
+  "dias": "23, 28, 29 y 30 de diciembre",
+  "edades": "De 8 a 16 años",
+  "horario": "De 9:30 a 13:30",
+  "precioOrientativo": "Jugadores del club, 65 € el campus completo o 18 € por día. Jugadores externos, 75 € el campus completo o 21 € por día.",
+  "inscripcion": "Plazas limitadas. Se puede ir al campus completo o a los días sueltos que se prefiera. Información e inscripciones en cvtorrelodones@gmail.com.",
+  "email": "cvtorrelodones@gmail.com",
+  "notas": "El 23 de diciembre la cita es a las 9:20 en la puerta del polideportivo.",
+  "origen": "club",
+  "fechaActualizacion": "2026-12-09"
  }
 ]
