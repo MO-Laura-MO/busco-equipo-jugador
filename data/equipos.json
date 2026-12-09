@@ -535,5 +535,23 @@
   "notas": "Se desplazan preferentemente por la zona sur: Getafe, Vallecas, Leganés, Vicálvaro, Villaverde, Pinto o Aluche.",
   "origen": "club",
   "fechaActualizacion": "2026-09-21"
+ },
+ {
+  "clubId": "club-tutribu-voley",
+  "categoria": "alevin",
+  "sexo": "mixto",
+  "tipoEntidad": [
+   "municipal"
+  ],
+  "liga": "",
+  "amistosos": "solo-visita",
+  "pabellon": "",
+  "municipioPabellon": "",
+  "disponibilidad": "",
+  "meses": "",
+  "contactoAmistosos": "",
+  "notas": "",
+  "origen": "club",
+  "fechaActualizacion": "2026-12-09"
  }
 ]
