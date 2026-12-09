@@ -1309,5 +1309,21 @@
   "colorAcento": "#304060",
   "verificado": true,
   "fechaActualizacion": "2026-09-12"
+ },
+ {
+  "id": "club-tutribu-voley",
+  "nombre": "Club TuTribu Voley",
+  "municipio": "Madrid",
+  "zona": "centro",
+  "web": "https://iwiactividades.es",
+  "redes": [],
+  "email": "",
+  "telefono": "+34 653 92 10 52",
+  "logo": "/clubes/club-tutribu-voley.png",
+  "descripcion": "Club de voleibol del norte de Madrid, con equipos de benjamín y alevín. Entrena en el Barrio del Pilar, Tetuán y Plaza Castilla.",
+  "colorFondo": "#8116bb",
+  "colorAcento": "#81c63a",
+  "verificado": true,
+  "fechaActualizacion": "2026-12-09"
  }
 ]
